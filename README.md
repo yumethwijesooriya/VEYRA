@@ -26,29 +26,54 @@
 
 **VEYRA** is an offline-first Windows desktop application that brings your daily activities together in one place.
 
-Whether you're studying, working out, playing sports, or simply managing your day, VEYRA helps you track your activities and visualize your progress.
+Whether you're studying, working out, playing sports, or managing your daily routine, VEYRA helps you track your activities, monitor your progress, and understand how you spend your time.
 
-Built with Python and PySide6, with a focus on simplicity, performance, and a premium user experience.
+Built with Python and PySide6, VEYRA focuses on simplicity, performance, privacy, and a premium user experience.
 
 ## Features
 
 | Feature | Description |
 |---|---|
-| 📚 Study Tracking | Organize subjects, lessons, study sessions, marks, and progress. |
-| 🏋️ Gym Tracking | Record exercises, workouts, and personal progress. |
-| ⚽ Sports Tracking | Track sports activities, records, and performance graphs. |
-| 📊 Statistics | Visualize your activity and progress over time. |
-| ⏰ Reminders | Keep track of important activities and tasks. |
-| 🌦️ Weather | View weather information and search for cities. |
-| 🎨 Personalization | Choose between three themes and six wallpapers. |
-| 💾 Backup & Restore | Back up and restore your local application data. |
-| 📁 CSV Export | Export your records for external use. |
+| 📚 **Study Tracking** | Organize subjects, lessons, study sessions, marks, and academic progress. |
+| 🏋️ **Gym Tracking** | Record exercises, workouts, and personal records. |
+| ⚽ **Sports Tracking** | Track sports activities, records, and performance. |
+| 📊 **Statistics** | Visualize your activities and progress through graphs. |
+| ⏰ **Reminders** | Keep track of important activities and tasks. |
+| 🌦️ **Weather** | View weather information and search for cities. |
+| 🎨 **Personalization** | Choose between three themes and six wallpapers. |
+| 💾 **Backup & Restore** | Back up and restore your local application data. |
+| 📁 **CSV Export** | Export your records for external use. |
+| 🖥️ **Dashboard** | Access your daily activity information from one place. |
 
 ## Screenshots
 
-*Application screenshots coming soon.*
+Explore the VEYRA interface.
 
-<!-- Add screenshots here when available. -->
+### Home Dashboard
+
+![VEYRA Home Dashboard](docs/screenshots/home.png)
+
+### Study Tracking
+
+![VEYRA Study Tracking](docs/screenshots/studies.png)
+
+### Gym Tracking
+
+![VEYRA Gym Tracking](docs/screenshots/gym.png)
+
+### Sports Tracking
+
+![VEYRA Sports Tracking](docs/screenshots/sports.png)
+
+### Statistics & Progress
+
+![VEYRA Statistics](docs/screenshots/statistics.png)
+
+### Personalization & Settings
+
+![VEYRA Settings](docs/screenshots/settings.png)
+
+---
 
 ## Installation
 
@@ -60,6 +85,8 @@ Built with Python and PySide6, with a focus on simplicity, performance, and a pr
 
 **Note:** The installer is currently unsigned. Windows SmartScreen may display a warning. Only run the installer if you trust its source.
 
+### Application Data
+
 Your application data is stored locally in:
 
 `%APPDATA%\ActivityTracker`
@@ -68,12 +95,14 @@ Uninstalling VEYRA preserves your existing application data.
 
 ## Technology Stack
 
-- **Language:** Python 3.12
-- **GUI Framework:** PySide6
-- **Database:** SQLite
-- **Packaging:** PyInstaller
-- **Installer:** Inno Setup
-- **Weather Data:** Open-Meteo API
+| Technology | Purpose |
+|---|---|
+| Python 3.12 | Core application |
+| PySide6 | Graphical user interface |
+| SQLite | Local database |
+| PyInstaller | Application packaging |
+| Inno Setup | Windows installer |
+| Open-Meteo API | Weather information |
 
 ## Running from Source
 
@@ -131,9 +160,9 @@ The installer will be generated at:
 
 ## Privacy & Data
 
-VEYRA is designed to work offline.
+VEYRA is designed with an offline-first approach.
 
-- Your activity records are stored locally.
+- Activity records are stored locally.
 - No account is required.
 - Your device location is not automatically accessed.
 - Weather information requires an internet connection and uses Open-Meteo.
@@ -150,7 +179,7 @@ See the [LICENSE](LICENSE) file for the project's MIT License.
 
 ## Contributing
 
-Contributions, suggestions, and bug reports are welcome.
+Contributions, suggestions, and bug reports are welcome!
 
 1. Fork the repository.
 2. Create a new branch.
@@ -158,13 +187,19 @@ Contributions, suggestions, and bug reports are welcome.
 4. Run the tests.
 5. Submit a pull request.
 
-For bug reports, include steps to reproduce the issue and any relevant error messages.
+For bug reports, include steps to reproduce the issue and relevant error messages.
 
 ## Developer
 
-**Yumeth Wijesooriya**
+<p align="center">
+  <strong>Yumeth Wijesooriya</strong>
+</p>
 
-[GitHub](https://github.com/yumethwijesooriya)
+<p align="center">
+  <a href="https://github.com/yumethwijesooriya">GitHub</a> ·
+  <a href="https://www.instagram.com/yumeth_.mp3/">Instagram</a> ·
+  <a href="https://www.linkedin.com/in/yumeth-wijesooriya-535247459/">LinkedIn</a>
+</p>
 
 ---
 
