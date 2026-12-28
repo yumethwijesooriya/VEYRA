@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+*.spec
+*.db
+*.csv
+.env
+installer/output/
+selftest.log
+.vscode/

@@ -1,0 +1,31 @@
+name: Build VEYRA for Windows
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: choco install innosetup -y --no-progress
+      - run: ./build.ps1
+      - name: Install, test and uninstall
+        shell: pwsh
+        run: |
+          $data = "$env:APPDATA\ActivityTracker"
+          New-Item -ItemType Directory -Force $data | Out-Null
+          Set-Content "$data\keep.txt" "user data"
+          Start-Process installer\output\VEYRA-Setup-1.0.0.exe -ArgumentList "/VERYSILENT","/SUPPRESSMSGBOXES" -Wait
+          $app = "$env:LOCALAPPDATA\Programs\VEYRA"
+          if (-not (Test-Path "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\VEYRA.lnk")) { throw "No Start Menu shortcut" }
+          $t = Start-Process "$app\VEYRA.exe" -ArgumentList "--selftest" -WorkingDirectory $env:TEMP -Wait -PassThru
+          if ($t.ExitCode -ne 0) { Get-Content "$env:TEMP\selftest.log"; throw "Installed app failed" }
+          Start-Process "$app\unins000.exe" -ArgumentList "/VERYSILENT" -Wait
+          Start-Sleep 5
+          if (-not (Test-Path "$data\keep.txt")) { throw "Uninstall removed user data" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VEYRA-1.0.0-Windows
+          path: |
+            installer/output/*.exe
+            dist/VEYRA
