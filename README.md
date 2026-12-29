@@ -1,24 +1,16 @@
 # VEYRA
 
-<p align="center">
-  <strong>Track your time. Shape your day.</strong>
-</p>
+**Track your time. Shape your day.**
 
-<p align="center">
-  A premium desktop activity tracker designed to help you understand your time, build better habits, and stay on track.
-</p>
+A premium desktop activity tracker designed to help you understand your time, build better habits, and stay on track.
 
-<p align="center">
-  <a href="https://github.com/yumethwijesooriya/VEYRA/releases/tag/v1.0.0">Download VEYRA</a> ·
-  <a href="https://github.com/yumethwijesooriya/VEYRA/issues">Report an Issue</a>
-</p>
+[Download VEYRA](https://github.com/yumethwijesooriya/VEYRA/releases/tag/v1.0.0) · [Report an Issue](https://github.com/yumethwijesooriya/VEYRA/issues)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0-0969DA?style=flat-square" alt="Version 1.0.0">
-  <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows">
-  <img src="https://img.shields.io/badge/python-3.12-3776AB?style=flat-square" alt="Python 3.12">
-  <img src="https://img.shields.io/badge/license-MIT-2EA44F?style=flat-square" alt="MIT License">
-</p>
+![Version](https://img.shields.io/badge/version-1.0.0-0969DA?style=flat-square)
+![Platform](https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square)
+![Python](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-2EA44F?style=flat-square)
+![Scoop](https://img.shields.io/badge/Scoop-Available-5391FE?style=flat-square)
 
 ---
 
@@ -77,11 +69,39 @@ Explore the VEYRA interface.
 
 ## Installation
 
+### Option 1: Direct Download
+
 1. Visit the [VEYRA Releases](https://github.com/yumethwijesooriya/VEYRA/releases) page.
 2. Download `VEYRA-Setup-1.0.0.exe`.
 3. Run the installer.
 4. Follow the installation instructions.
 5. Launch VEYRA from the Windows Start Menu.
+
+### Option 2: Install via Scoop
+
+VEYRA is available through its own Scoop bucket.
+
+**Install:**
+
+```powershell
+scoop bucket add veyra https://github.com/yumethwijesooriya/veyra-bucket
+scoop install veyra
+```
+
+**Update:**
+
+```powershell
+scoop update
+scoop update veyra
+```
+
+**Uninstall:**
+
+```powershell
+scoop uninstall veyra
+```
+
+**Requirements:** Windows 10/11 (64-bit) and [Scoop](https://scoop.sh/).
 
 **Note:** The installer is currently unsigned. Windows SmartScreen may display a warning. Only run the installer if you trust its source.
 
@@ -130,19 +150,19 @@ py -3.12 -m venv .venv
 
 Install dependencies:
 
-```bash
+```powershell
 pip install -r requirements.txt
 ```
 
 Run VEYRA:
 
-```bash
+```powershell
 python main.py
 ```
 
 ### Run Tests
 
-```bash
+```powershell
 python -m unittest discover -s tests -t .
 ```
 
@@ -191,19 +211,12 @@ For bug reports, include steps to reproduce the issue and relevant error message
 
 ## Developer
 
-<p align="center">
-  <strong>Yumeth Wijesooriya</strong>
-</p>
+**Yumeth Wijesooriya**
 
-<p align="center">
-  <a href="https://github.com/yumethwijesooriya">GitHub</a> ·
-  <a href="https://www.instagram.com/yumeth_.mp3/">Instagram</a> ·
-  <a href="https://www.linkedin.com/in/yumeth-wijesooriya-535247459/">LinkedIn</a>
-</p>
+[GitHub](https://github.com/yumethwijesooriya) · [Instagram](https://www.instagram.com/yumeth__.mp3/) · [LinkedIn](https://www.linkedin.com/in/yumeth-wijesooriya-535247459/)
 
 ---
 
-<p align="center">
-  <strong>VEYRA</strong><br>
-  Track your time. Shape your day.
-</p>
+**VEYRA**
+
+Track your time. Shape your day.
