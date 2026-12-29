@@ -1,16 +1,25 @@
-# VEYRA
+<h1 align="center">VEYRA</h1>
 
-**Track your time. Shape your day.**
+<p align="center">
+  <strong>Track your time. Shape your day.</strong>
+</p>
 
-A premium desktop activity tracker designed to help you understand your time, build better habits, and stay on track.
+<p align="center">
+  A premium desktop activity tracker designed to help you understand your time, build better habits, and stay on track.
+</p>
 
-[Download VEYRA](https://github.com/yumethwijesooriya/VEYRA/releases/tag/v1.0.0) · [Report an Issue](https://github.com/yumethwijesooriya/VEYRA/issues)
+<p align="center">
+  <a href="https://github.com/yumethwijesooriya/VEYRA/releases/tag/v1.0.0">Download VEYRA</a> ·
+  <a href="https://github.com/yumethwijesooriya/VEYRA/issues">Report an Issue</a>
+</p>
 
-![Version](https://img.shields.io/badge/version-1.0.0-0969DA?style=flat-square)
-![Platform](https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square)
-![Python](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-2EA44F?style=flat-square)
-![Scoop](https://img.shields.io/badge/Scoop-Available-5391FE?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/version-1.0.0-0969DA?style=flat-square" alt="Version 1.0.0">
+  <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows">
+  <img src="https://img.shields.io/badge/python-3.12-3776AB?style=flat-square" alt="Python 3.12">
+  <img src="https://img.shields.io/badge/license-MIT-2EA44F?style=flat-square" alt="MIT License">
+  <img src="https://img.shields.io/badge/Scoop-Available-5391FE?style=flat-square" alt="Scoop Available">
+</p>
 
 ---
 
